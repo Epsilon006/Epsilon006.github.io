@@ -2,51 +2,73 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0c2024"><meta name="description" content="An interactive personal space by Epsilon006. Reach through rain and mist to the other side of the glass.">
-  <title>Epsilon006 · Beyond the Rain</title>
+  <meta name="theme-color" content="#0c2024"><meta name="description" content="Epsilon006 · AI Systems Engineer. Agent Runtime &amp; Architecture, Inference Infrastructure, and reproducible engineering investigations.">
+  <title>Epsilon006 · AI Systems Engineer</title>
   <link rel="canonical" href="https://epsilon006.github.io/">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./engineering.css">
 </head>
 <body>
   <div class="landscape" aria-hidden="true"><img class="landscape-photo" src="./assets/misty-lake.png" alt="" fetchpriority="high"><div class="valley-haze"></div></div>
   <canvas id="weather" aria-hidden="true"></canvas>
-  <div class="outer-label" aria-hidden="true"><span>RAINSCAPE</span><span>EST. 006</span></div>
   <main id="glass" class="glass" aria-label="Epsilon006 interactive glass homepage">
     <div class="art" aria-hidden="true"><img src="./assets/cyber-muse.png" alt=""><div class="art-shade"></div></div>
     <canvas id="pane-rain" aria-hidden="true"></canvas><canvas id="mist" aria-hidden="true"></canvas>
     <div class="scene-touch" aria-hidden="true"></div><div class="reflection" aria-hidden="true"></div>
     <header class="header">
       <a class="identity" href="https://github.com/Epsilon006"><span class="mark">ε</span><span>EPSILON<span class="identity-number">006</span></span></a>
-      <span class="edition">PERSONAL SPACE / BEYOND THE RAIN</span>
+      <a class="edition" href="https://github.com/Epsilon006/engineering-notes" target="_blank" rel="noreferrer">ENGINEERING NOTES ↗</a>
       <button id="close" class="icon-button" aria-label="Close the glass homepage" title="Close the glass · Esc">×</button>
     </header>
     <div class="content">
-      <div class="eyebrow"><span class="status-dot"></span> OPEN SOURCE · AI · AUTOMATION</div>
-      <h1>Beyond<span>the rain.</span></h1>
-      <p class="english-title">On the other side of the glass.</p>
-      <p class="description">A little code. A little imagination.<br>Stay curious between the real and the virtual.</p>
-      <a class="profile-link" href="https://github.com/Epsilon006">Explore my GitHub <span>↗</span></a>
-      <nav class="projects" aria-label="Open-source repository forks">
-        <p class="section-label">OPEN-SOURCE REPOSITORIES <span>03</span></p>
-        <a href="https://github.com/Epsilon006/adk-python" target="_blank" rel="noreferrer"><span class="project-index">01</span><span class="project-detail"><strong>adk-python <span class="repo-kind">Fork</span></strong><small>Python agent development · Google ADK</small></span><span class="arrow">↗</span></a>
-        <a href="https://github.com/Epsilon006/aegra" target="_blank" rel="noreferrer"><span class="project-index">02</span><span class="project-detail"><strong>aegra <span class="repo-kind">Fork</span></strong><small>Self-hosted LangGraph agent backend</small></span><span class="arrow">↗</span></a>
-        <a href="https://github.com/Epsilon006/browser-use" target="_blank" rel="noreferrer"><span class="project-index">03</span><span class="project-detail"><strong>browser-use <span class="repo-kind">Fork</span></strong><small>AI-powered browser automation</small></span><span class="arrow">↗</span></a>
+      <div class="eyebrow">AI SYSTEMS ENGINEER</div>
+      <h1>Epsilon006</h1>
+      <p class="focus-areas">Agent Runtime &amp; Architecture <span> / </span> Inference Infrastructure</p>
+      <p class="intro">I work on agent execution, tool orchestration, and the resource constraints behind LLM inference.</p>
+      <a class="profile-link" href="https://github.com/Epsilon006">GitHub profile <span>↗</span></a>
+
+      <section class="investigations" aria-labelledby="investigations-title">
+        <div class="work-heading"><h2 class="section-label" id="investigations-title">SELECTED WORK</h2><a href="https://github.com/Epsilon006/engineering-notes" target="_blank" rel="noreferrer">Engineering notes ↗</a></div>
+        <p class="work-intro">Investigations, runtime fixes, and infrastructure contributions.</p>
+        <a class="case-study" href="https://github.com/Epsilon006/engineering-notes/blob/main/tensorrt-llm/issue-21470/README.md" target="_blank" rel="noreferrer">
+          <span class="case-context">TENSORRT-LLM / TECHNICAL NOTE</span>
+          <h3>From 16 GPUs to a<br>4 MiB reproducer.</h3>
+          <p>A native KV cache failure reproduced on one RTX 5080. An investigation into capacity limits, and why widening the index buffer alone is insufficient.</p>
+          <span class="case-method">Single-GPU reproduction · Capacity analysis · Review</span>
+          <span class="case-link">Read the investigation <span>↗</span></span>
+        </a>
+        <!-- Add future contributions as work-entry articles: project/type, title, summary, source link. -->
+        <div class="work-grid">
+          <article class="work-entry"><span class="work-meta">LIVEKIT AGENTS <span>Merged PR</span></span><h3><a href="https://github.com/livekit/agents/pull/7905" target="_blank" rel="noreferrer">Preserving tool results across concurrent updates</a></h3><p>Serialize realtime context snapshots and pushes so a stale update cannot delete a newly acknowledged tool result.</p><a class="work-source" href="https://github.com/livekit/agents/pull/7905" target="_blank" rel="noreferrer">PR #7905 <span>↗</span></a></article>
+          <article class="work-entry"><span class="work-meta">LIVEKIT AGENTS <span>PR</span></span><h3><a href="https://github.com/livekit/agents/pull/8379" target="_blank" rel="noreferrer">Keeping voice agents busy until replies finish</a></h3><p>Track tool work and pending answers across speech, continuation, interruption, and fallback boundaries.</p><a class="work-source" href="https://github.com/livekit/agents/pull/8379" target="_blank" rel="noreferrer">PR #8379 <span>↗</span></a></article>
+          <article class="work-entry"><span class="work-meta">TENSORRT-LLM <span>PR</span></span><h3><a href="https://github.com/NVIDIA/TensorRT-LLM/pull/20682" target="_blank" rel="noreferrer">Preserving video frames and their source timeline</a></h3><p>Address double sampling in Qwen3-VL inputs while retaining pre-sampled frames and source timestamps.</p><a class="work-source" href="https://github.com/NVIDIA/TensorRT-LLM/pull/20682" target="_blank" rel="noreferrer">PR #20682 <span>↗</span></a></article>
+          <article class="work-entry"><span class="work-meta">LITELLM <span>PR</span></span><h3><a href="https://github.com/BerriAI/litellm/pull/48193" target="_blank" rel="noreferrer">Failing closed when MCP toolsets disappear</a></h3><p>Prevent unresolved key toolsets from expanding server and tool access after a permission grant is deleted.</p><a class="work-source" href="https://github.com/BerriAI/litellm/pull/48193" target="_blank" rel="noreferrer">PR #48193 <span>↗</span></a></article>
+          <article class="work-entry"><span class="work-meta">GOOGLE ADK <span>PR</span></span><h3><a href="https://github.com/google/adk-python/pull/7095" target="_blank" rel="noreferrer">Separating state updates from final responses</a></h3><p>Keep state-only callback events from ending a response before the agent's actual output arrives.</p><a class="work-source" href="https://github.com/google/adk-python/pull/7095" target="_blank" rel="noreferrer">PR #7095 <span>↗</span></a></article>
+          <article class="work-entry"><span class="work-meta">AEGRA <span>Merged PR</span></span><h3><a href="https://github.com/aegra/aegra/pull/594" target="_blank" rel="noreferrer">Graph configuration with versioned descriptions</a></h3><p>Support object-form graph entries and synchronize assistant descriptions while preserving earlier versions.</p><a class="work-source" href="https://github.com/aegra/aegra/pull/594" target="_blank" rel="noreferrer">PR #594 <span>↗</span></a></article>
+        </div>
+        <div class="work-archive"><span>More contributions and ongoing work</span><a href="https://github.com/pulls?q=is%3Apr+author%3AEpsilon006" target="_blank" rel="noreferrer">Browse all pull requests ↗</a></div>
+      </section>
+      <p class="approach">Clear interfaces. Explicit state. Reproducible validation.</p>
+      <nav class="working-repos" aria-label="Working repositories, forks">
+        <span>Working repositories <small>(forks)</small></span>
+        <a href="https://github.com/Epsilon006/adk-python" target="_blank" rel="noreferrer">adk-python ↗</a>
+        <a href="https://github.com/Epsilon006/aegra" target="_blank" rel="noreferrer">aegra ↗</a>
+        <a href="https://github.com/Epsilon006/browser-use" target="_blank" rel="noreferrer">browser-use ↗</a>
       </nav>
     </div>
-    <div class="character-note" aria-hidden="true"><span class="tiny-cross">+</span><span>Across the glass<br><b>HATSUNE MIKU</b></span></div>
     <footer class="toolbar">
       <span class="hint"><span class="touch-symbol">◎</span> Move to stir the rain · Drag to clear the mist</span>
       <div class="controls"><span class="rain-control"><label for="rain">Rain</label><input id="rain" type="range" min="0" max="100" value="65" aria-label="Rain"><output id="rain-state" for="rain">Steady rain · 65%</output></span><button data-sound aria-pressed="false">Sound off</button><span class="volume-control"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="40" aria-label="Sound volume"></span><label class="time-control">Time <select id="sound-time" aria-label="Sound time of day"><option value="auto">Auto · local time</option><option value="dawn">Dawn</option><option value="day">Day</option><option value="dusk">Dusk</option><option value="night">Night</option></select></label><button id="reset" title="Let the mist settle again">Reset mist</button><button id="pause" aria-pressed="false">Pause motion</button></div>
     </footer>
   </main>
   <div id="rest" class="rest" hidden><span class="rest-overline">ONLY THE RAIN REMAINS</span><p>Let the world fall quiet.</p><button id="reopen">Reopen the glass <span>↗</span></button><button data-sound aria-pressed="false">Sound off</button></div>
-  <div class="outside-footer" aria-hidden="true"><span>01 / RAIN & WATER</span><span class="footer-center">ONE GESTURE. TWO WORLDS.</span><span>02 / MIST & MIKU</span></div>
   <div class="sr-only" role="status" id="announcement"></div>
   <script src="./weather-model.js"></script>
   <script src="./soundscape.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>
+
 
 
 
