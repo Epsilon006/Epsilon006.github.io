@@ -1,75 +1,15 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0c2024"><meta name="description" content="Epsilon006 · AI Systems Engineer. Agent Runtime &amp; Architecture, Inference Infrastructure, and reproducible engineering investigations.">
-  <title>Epsilon006 · AI Systems Engineer</title>
-  <link rel="canonical" href="https://epsilon006.github.io/">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./engineering.css">
-</head>
-<body>
-  <div class="landscape" aria-hidden="true"><img class="landscape-photo" src="./assets/misty-lake.png" alt="" fetchpriority="high"><div class="valley-haze"></div></div>
-  <canvas id="weather" aria-hidden="true"></canvas>
-  <main id="glass" class="glass" aria-label="Epsilon006 interactive glass homepage">
-    <div class="art" aria-hidden="true"><img src="./assets/cyber-muse.png" alt=""><div class="art-shade"></div></div>
-    <canvas id="pane-rain" aria-hidden="true"></canvas><canvas id="mist" aria-hidden="true"></canvas>
-    <div class="scene-touch" aria-hidden="true"></div><div class="reflection" aria-hidden="true"></div>
-    <header class="header">
-      <a class="identity" href="https://github.com/Epsilon006"><span class="mark">ε</span><span>EPSILON<span class="identity-number">006</span></span></a>
-      <a class="edition" href="https://github.com/Epsilon006/engineering-notes" target="_blank" rel="noreferrer">ENGINEERING NOTES ↗</a>
-      <button id="close" class="icon-button" aria-label="Close the glass homepage" title="Close the glass · Esc">×</button>
-    </header>
-    <div class="content">
-      <div class="eyebrow">AI SYSTEMS ENGINEER</div>
-      <h1>Epsilon006</h1>
-      <p class="focus-areas">Agent Runtime &amp; Architecture <span> / </span> Inference Infrastructure</p>
-      <p class="intro">I work on agent execution, tool orchestration, and the resource constraints behind LLM inference.</p>
-      <a class="profile-link" href="https://github.com/Epsilon006">GitHub profile <span>↗</span></a>
-
-      <section class="investigations" aria-labelledby="investigations-title">
-        <div class="work-heading"><h2 class="section-label" id="investigations-title">SELECTED WORK</h2><a href="https://github.com/Epsilon006/engineering-notes" target="_blank" rel="noreferrer">Engineering notes ↗</a></div>
-        <p class="work-intro">Investigations, runtime fixes, and infrastructure contributions.</p>
-        <a class="case-study" href="https://github.com/Epsilon006/engineering-notes/blob/main/tensorrt-llm/issue-21470/README.md" target="_blank" rel="noreferrer">
-          <span class="case-context">TENSORRT-LLM / TECHNICAL NOTE</span>
-          <h3>From 16 GPUs to a<br>4 MiB reproducer.</h3>
-          <p>A native KV cache failure reproduced on one RTX 5080. An investigation into capacity limits, and why widening the index buffer alone is insufficient.</p>
-          <span class="case-method">Single-GPU reproduction · Capacity analysis · Review</span>
-          <span class="case-link">Read the investigation <span>↗</span></span>
-        </a>
-        <!-- Add future contributions as work-entry articles: project/type, title, summary, source link. -->
-        <div class="work-grid">
-          <article class="work-entry"><span class="work-meta">LIVEKIT AGENTS <span>Merged PR</span></span><h3><a href="https://github.com/livekit/agents/pull/7905" target="_blank" rel="noreferrer">Preserving tool results across concurrent updates</a></h3><p>Serialize realtime context snapshots and pushes so a stale update cannot delete a newly acknowledged tool result.</p><a class="work-source" href="https://github.com/livekit/agents/pull/7905" target="_blank" rel="noreferrer">PR #7905 <span>↗</span></a></article>
-          <article class="work-entry"><span class="work-meta">LIVEKIT AGENTS <span>PR</span></span><h3><a href="https://github.com/livekit/agents/pull/8379" target="_blank" rel="noreferrer">Keeping voice agents busy until replies finish</a></h3><p>Track tool work and pending answers across speech, continuation, interruption, and fallback boundaries.</p><a class="work-source" href="https://github.com/livekit/agents/pull/8379" target="_blank" rel="noreferrer">PR #8379 <span>↗</span></a></article>
-          <article class="work-entry"><span class="work-meta">TENSORRT-LLM <span>PR</span></span><h3><a href="https://github.com/NVIDIA/TensorRT-LLM/pull/20682" target="_blank" rel="noreferrer">Preserving video frames and their source timeline</a></h3><p>Address double sampling in Qwen3-VL inputs while retaining pre-sampled frames and source timestamps.</p><a class="work-source" href="https://github.com/NVIDIA/TensorRT-LLM/pull/20682" target="_blank" rel="noreferrer">PR #20682 <span>↗</span></a></article>
-          <article class="work-entry"><span class="work-meta">LITELLM <span>PR</span></span><h3><a href="https://github.com/BerriAI/litellm/pull/48193" target="_blank" rel="noreferrer">Failing closed when MCP toolsets disappear</a></h3><p>Prevent unresolved key toolsets from expanding server and tool access after a permission grant is deleted.</p><a class="work-source" href="https://github.com/BerriAI/litellm/pull/48193" target="_blank" rel="noreferrer">PR #48193 <span>↗</span></a></article>
-          <article class="work-entry"><span class="work-meta">GOOGLE ADK <span>PR</span></span><h3><a href="https://github.com/google/adk-python/pull/7095" target="_blank" rel="noreferrer">Separating state updates from final responses</a></h3><p>Keep state-only callback events from ending a response before the agent's actual output arrives.</p><a class="work-source" href="https://github.com/google/adk-python/pull/7095" target="_blank" rel="noreferrer">PR #7095 <span>↗</span></a></article>
-          <article class="work-entry"><span class="work-meta">AEGRA <span>Merged PR</span></span><h3><a href="https://github.com/aegra/aegra/pull/594" target="_blank" rel="noreferrer">Graph configuration with versioned descriptions</a></h3><p>Support object-form graph entries and synchronize assistant descriptions while preserving earlier versions.</p><a class="work-source" href="https://github.com/aegra/aegra/pull/594" target="_blank" rel="noreferrer">PR #594 <span>↗</span></a></article>
-        </div>
-        <div class="work-archive"><span>More contributions and ongoing work</span><a href="https://github.com/pulls?q=is%3Apr+author%3AEpsilon006" target="_blank" rel="noreferrer">Browse all pull requests ↗</a></div>
-      </section>
-      <p class="approach">Clear interfaces. Explicit state. Reproducible validation.</p>
-      <nav class="working-repos" aria-label="Working repositories, forks">
-        <span>Working repositories <small>(forks)</small></span>
-        <a href="https://github.com/Epsilon006/adk-python" target="_blank" rel="noreferrer">adk-python ↗</a>
-        <a href="https://github.com/Epsilon006/aegra" target="_blank" rel="noreferrer">aegra ↗</a>
-        <a href="https://github.com/Epsilon006/browser-use" target="_blank" rel="noreferrer">browser-use ↗</a>
-      </nav>
-    </div>
-    <footer class="toolbar">
-      <span class="hint"><span class="touch-symbol">◎</span> Move to stir the rain · Drag to clear the mist</span>
-      <div class="controls"><span class="rain-control"><label for="rain">Rain</label><input id="rain" type="range" min="0" max="100" value="65" aria-label="Rain"><output id="rain-state" for="rain">Steady rain · 65%</output></span><button data-sound aria-pressed="false">Sound off</button><span class="volume-control"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="40" aria-label="Sound volume"></span><label class="time-control">Time <select id="sound-time" aria-label="Sound time of day"><option value="auto">Auto · local time</option><option value="dawn">Dawn</option><option value="day">Day</option><option value="dusk">Dusk</option><option value="night">Night</option></select></label><button id="reset" title="Let the mist settle again">Reset mist</button><button id="pause" aria-pressed="false">Pause motion</button></div>
-    </footer>
-  </main>
-  <div id="rest" class="rest" hidden><span class="rest-overline">ONLY THE RAIN REMAINS</span><p>Let the world fall quiet.</p><button id="reopen">Reopen the glass <span>↗</span></button><button data-sound aria-pressed="false">Sound off</button></div>
-  <div class="sr-only" role="status" id="announcement"></div>
-  <script src="./weather-model.js"></script>
-  <script src="./soundscape.js"></script>
-  <script src="./app.js"></script>
-</body>
-</html>
-
-
-
-
-
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101714"><meta name="description" content="Epsilon006 — independent engineering notes on agent systems, inference infrastructure and reproducible investigations."><title>Epsilon006 — Research & Engineering</title><link rel="canonical" href="https://epsilon006.github.io/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="studio.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="site-header shell"><a class="brand" href="./" aria-label="Epsilon006 home"><span class="symbol">ε</span><span>EPSILON<span class="muted">006</span></span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#lab">Lab</a><a href="#notes">Notes</a><a href="rain.html" class="room-link">Rain room <span>↗</span></a></nav></header>
+<main id="main" class="shell"><section class="hero"><div class="hero-copy"><p class="kicker"><span class="dot"></span> Independent engineering <span class="slash">/</span> 2026</p><h1>Building systems.<br><em>Understanding<br>their limits.</em></h1><p class="lede">I explore agent runtimes, inference infrastructure, and the subtle failures that emerge when complex systems meet reality.</p><div class="actions"><a class="primary" href="#work">Explore my work <span>↓</span></a><a class="textlink" href="https://github.com/Epsilon006">GitHub ↗</a></div></div><a class="hero-art" href="rain.html" aria-label="Enter the Rain Room"><img src="assets/misty-lake.png" alt="Misty mountain valley and quiet water"><div class="art-caption"><span>FIG. 01 / THE QUIET BETWEEN</span><span>Enter the rain room ↗</span></div><svg class="art-mark" viewBox="0 0 180 180" fill="none" aria-hidden="true"><circle cx="90" cy="90" r="66"/><circle cx="90" cy="90" r="44"/><path d="M90 4v172M4 90h172M29 29l122 122M151 29L29 151"/><circle cx="90" cy="90" r="5" fill="currentColor"/></svg></a></section>
+<section id="work" class="section"><div class="section-head"><p class="kicker">01 / Selected investigation</p><span class="muted mono">REPRODUCIBLE ENGINEERING</span></div><a class="feature" href="https://github.com/Epsilon006/engineering-notes/blob/main/tensorrt-llm/issue-21470/README.md"><div class="feature-copy"><p class="tag">NVIDIA TENSORRT-LLM · TECHNICAL NOTE</p><h2>From 16 GPUs<br>to a 4 MiB<br><em>reproducer.</em></h2><p>Tracing a native KV cache failure to its capacity constraints, with a single RTX 5080 and a minimal reproduction.</p><span class="textlink">Read the investigation ↗</span></div><div class="diagram" aria-label="Illustration of reducing a multi-GPU problem to a single GPU reproduction"><div class="diagram-top"><span>01 / REDUCTION</span><span>KV CACHE</span></div><div class="gpu-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="diagram-arrow">↓ <span>Isolate the failure</span></div><div class="gpu-single"><i></i><div><strong>4 MiB</strong><span>Minimal reproducer</span></div></div><div class="diagram-bottom">16 GPUs → 1 GPU / CAPACITY ANALYSIS</div></div></a></section>
+<section class="section" aria-labelledby="oss"><div class="section-head"><p class="kicker">02 / Open source</p><a class="textlink" href="https://github.com/pulls?q=is%3Apr+author%3AEpsilon006">All contributions ↗</a></div><h2 id="oss" class="section-title">Engineering in the open.</h2><p class="section-intro">Selected changes and investigations, with their actual contribution status.</p><div class="work-list">
+<article><div class="project"><span class="project-num">01</span><span>LIVEKIT AGENTS</span></div><div><h3><a href="https://github.com/livekit/agents/pull/7905">Preserving tool results across concurrent updates ↗</a></h3><p>Serialize realtime context updates to prevent stale snapshots from discarding acknowledged tool results.</p></div><span class="badge merged">Merged</span></article>
+<article><div class="project"><span class="project-num">02</span><span>AEGRA</span></div><div><h3><a href="https://github.com/aegra/aegra/pull/770">Validating store namespaces and filter operators ↗</a></h3><p>Reject invalid namespace labels and unsupported filter operators at the API boundary.</p></div><span class="badge merged">Merged</span></article>
+<article><div class="project"><span class="project-num">03</span><span>AEGRA</span></div><div><h3><a href="https://github.com/aegra/aegra/pull/806">Enforcing authorization on thread updates ↗</a></h3><p>Apply permission filters to metadata updates, including concurrent changes and related update routes.</p></div><span class="badge">PR · open</span></article>
+<article><div class="project"><span class="project-num">04</span><span>TENSORRT-LLM</span></div><div><h3><a href="https://github.com/NVIDIA/TensorRT-LLM/pull/20682">Preserving video frames and their source timeline ↗</a></h3><p>Investigate double sampling in Qwen3-VL and preserve pre-sampled frames and timestamps.</p></div><span class="badge">PR · open</span></article>
+<article><div class="project"><span class="project-num">05</span><span>GOOGLE ADK</span></div><div><h3><a href="https://github.com/google/adk-python/issues/7078">Separating state changes from final responses ↗</a></h3><p>Exploring a backward-compatible distinction between callback-generated events and genuine terminal responses.</p></div><span class="badge">Exploration</span></article>
+</div><p class="snapshot">Contribution status snapshot · 12 Dec 2026 · Follow linked issues and PRs for current status.</p></section>
+<section id="lab" class="section"><div class="section-head"><p class="kicker">03 / The lab</p><span class="muted mono">EXPERIMENTAL</span></div><div class="lab"><div><p class="tag">RESEARCH DIRECTION / 001</p><h2>Less video.<br><em>More understanding.</em></h2><p>Exploring whether changes between frames can reduce redundant visual processing while preserving temporal context for multimodal agents.</p><span class="badge">Concept · not yet benchmarked</span></div><div class="frames" aria-label="Conceptual frame selection diagram"><div class="frame-row"><i></i><i></i><i class="selected"></i><i></i><i class="selected"></i></div><div class="frame-line"></div><div class="frame-row output"><i></i><i></i></div><p class="mono">DENSE INPUT → SELECTIVE EVIDENCE</p></div></div></section>
+<section id="notes" class="section notes"><div><p class="kicker">04 / Field notes</p><h2>Learn by tracing<br><em>what breaks.</em></h2></div><div><p>Engineering investigations, reproducible experiments, and notes on the choices behind reliable systems.</p><a class="textlink" href="https://github.com/Epsilon006/engineering-notes">Browse engineering notes ↗</a></div></section></main>
+<footer class="shell footer"><div><a class="brand" href="./"><span class="symbol">ε</span><span>EPSILON006</span></a><p>Clear interfaces. Explicit state. Reproducible validation.</p></div><div class="footer-links"><a href="https://github.com/Epsilon006">GitHub ↗</a><a href="rain.html">The rain room ↗</a></div></footer></body></html>
